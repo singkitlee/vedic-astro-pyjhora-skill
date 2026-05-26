@@ -1,0 +1,7 @@
+PyJHora==4.4.5
+pyswisseph
+timezonefinder
+geopy
+pytz
+ephem
+markdown
